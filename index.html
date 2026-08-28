@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio of Angel Maria - First-Year B.Tech AI & Data Science Student at Viswajyothi College of Engineering. Passionate about coding, algorithms, and real-world problem solving.">
+  <meta name="keywords" content="Angel Maria, Portfolio, AI DS Student, Viswajyothi College of Engineering, Python, MySQL, Artificial Intelligence, Data Science">
+  <meta name="author" content="Angel Maria">
+  
+  <!-- Open Graph Meta Tags for Social Sharing -->
+  <meta property="og:title" content="Angel Maria | AI & Data Science Student">
+  <meta property="og:description" content="Personal portfolio of Angel Maria - B.Tech AI & Data Science Student passionate about building intelligent, real-world solutions.">
+  <meta property="og:type" content="website">
+  
+  <title>Angel Maria | AI & Data Science Student</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background Glow Accents -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Angel Maria Homepage">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Angel Maria</span>
+        <span class="logo-tag">/AI-DS</span>
+        <span class="logo-bracket">&gt;</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Items & Theme Toggle -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-contact-btn">
+          <span>Get in Touch</span>
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Toggle Mobile Navigation" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <!-- Interactive Constellation / Neural Canvas -->
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          
+          <!-- Status Badge -->
+          <div class="status-badge-wrapper animate-on-scroll">
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              <span class="status-text">First-Year B.Tech AI & Data Science Student</span>
+            </div>
+          </div>
+
+          <!-- Hero Main Title -->
+          <h1 class="hero-title animate-on-scroll">
+            Hello, I'm <br>
+            <span class="gradient-text">Angel Maria</span>
+          </h1>
+
+          <!-- Headline & Subtitle -->
+          <p class="hero-headline animate-on-scroll">
+            <span class="headline-badge">AI DS Student</span>
+            <span class="headline-divider">•</span>
+            <span class="headline-location">
+              <i data-lucide="map-pin" class="inline-icon"></i> Kerala, India
+            </span>
+          </p>
+
+          <p class="hero-description animate-on-scroll">
+            I’m a first-year AI & Data Science student passionate about coding, algorithms, and building things that solve real-world problems.
+          </p>
+
+          <!-- Quick Info Cards -->
+          <div class="hero-quick-info animate-on-scroll">
+            <div class="quick-pill">
+              <i data-lucide="graduation-cap" class="pill-icon"></i>
+              <span>Viswajyothi College of Engineering</span>
+            </div>
+            <div class="quick-pill">
+              <i data-lucide="calendar" class="pill-icon"></i>
+              <span>Batch 2026 – 2030</span>
+            </div>
+          </div>
+
+          <!-- Call to Action Buttons -->
+          <div class="hero-cta-group animate-on-scroll">
+            <a href="https://github.com/am2423282-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="hero-github-btn">
+              <i data-lucide="github" class="btn-icon"></i>
+              <span>GitHub</span>
+              <i data-lucide="external-link" class="btn-external-icon"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/angel-maria-189b12431" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-linkedin-btn">
+              <i data-lucide="linkedin" class="btn-icon"></i>
+              <span>LinkedIn</span>
+              <i data-lucide="external-link" class="btn-external-icon"></i>
+            </a>
+
+            <a href="#contact" class="btn btn-tertiary" id="hero-contact-btn">
+              <i data-lucide="mail" class="btn-icon"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links & Direct Actions -->
+          <div class="hero-direct-links animate-on-scroll">
+            <button class="quick-copy-pill" data-copy="am2423282@gmail.com" title="Click to copy email">
+              <i data-lucide="mail" class="copy-pill-icon"></i>
+              <span>am2423282@gmail.com</span>
+              <i data-lucide="copy" class="copy-indicator"></i>
+            </button>
+            <button class="quick-copy-pill" data-copy="8700154149" title="Click to copy phone">
+              <i data-lucide="phone" class="copy-pill-icon"></i>
+              <span>8700154149</span>
+              <i data-lucide="copy" class="copy-indicator"></i>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Hero Visual / Floating Card Component -->
+        <div class="hero-visual animate-on-scroll">
+          <div class="profile-card-glass">
+            <div class="card-glow-layer"></div>
+            <div class="profile-avatar-wrapper">
+              <div class="profile-avatar-initials">
+                <span>AM</span>
+              </div>
+              <div class="avatar-ring"></div>
+            </div>
+
+            <div class="profile-card-info">
+              <h2 class="profile-card-name">Angel Maria</h2>
+              <p class="profile-card-title">B.Tech AI & Data Science</p>
+              <div class="profile-card-tags">
+                <span class="tech-tag"><i data-lucide="code-2" class="tag-icon"></i> Python</span>
+                <span class="tech-tag"><i data-lucide="database" class="tag-icon"></i> MySQL</span>
+                <span class="tech-tag"><i data-lucide="mic" class="tag-icon"></i> Public Speaking</span>
+              </div>
+            </div>
+
+            <div class="profile-card-footer">
+              <div class="profile-stat">
+                <span class="stat-label">Institution</span>
+                <span class="stat-val">Viswajyothi College</span>
+              </div>
+              <div class="profile-stat">
+                <span class="stat-label">Location</span>
+                <span class="stat-val">Kerala, IN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="scroll-text">Explore</span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">Get to Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Bio Text Column -->
+          <div class="about-text-card glass-card animate-on-scroll">
+            <div class="card-icon-header">
+              <div class="feature-icon-box">
+                <i data-lucide="user" class="feature-icon"></i>
+              </div>
+              <h3 class="card-heading">Passionate Learner & Problem Solver</h3>
+            </div>
+            
+            <p class="about-lead">
+              I’m a first-year <strong>AI and Data Science</strong> student at Viswajyothi College of Engineering, deeply passionate about coding and building practical solutions that address real challenges.
+            </p>
+            
+            <p class="about-body">
+              My journey in technology is driven by curiosity—from understanding how algorithms process complex information to developing data structures that drive intelligent decision-making. I enjoy breaking down problems systematically and applying my skills in <strong>Python</strong> and <strong>MySQL</strong> to build solid foundations.
+            </p>
+
+            <div class="about-key-points">
+              <div class="key-point-item">
+                <div class="key-icon-wrap"><i data-lucide="sparkles" class="key-icon"></i></div>
+                <div class="key-text">
+                  <h4>Curiosity-Driven</h4>
+                  <p>Eager to explore emerging technologies in AI, machine learning, and data analytics.</p>
+                </div>
+              </div>
+              <div class="key-point-item">
+                <div class="key-icon-wrap"><i data-lucide="message-square" class="key-icon"></i></div>
+                <div class="key-text">
+                  <h4>Effective Communicator</h4>
+                  <p>Skilled in public speaking, presenting ideas clearly, and collaborating in team environments.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Facts / Summary Column -->
+          <div class="about-facts-column">
+            
+            <div class="fact-card glass-card animate-on-scroll">
+              <div class="fact-icon-wrap">
+                <i data-lucide="map-pin" class="fact-icon"></i>
+              </div>
+              <div class="fact-content">
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Kerala, India</span>
+              </div>
+            </div>
+
+            <div class="fact-card glass-card animate-on-scroll">
+              <div class="fact-icon-wrap">
+                <i data-lucide="book-open" class="fact-icon"></i>
+              </div>
+              <div class="fact-content">
+                <span class="fact-label">Academic Program</span>
+                <span class="fact-value">B.Tech AI & Data Science</span>
+              </div>
+            </div>
+
+            <div class="fact-card glass-card animate-on-scroll">
+              <div class="fact-icon-wrap">
+                <i data-lucide="building" class="fact-icon"></i>
+              </div>
+              <div class="fact-content">
+                <span class="fact-label">College</span>
+                <span class="fact-value">Viswajyothi College of Engineering</span>
+              </div>
+            </div>
+
+            <div class="fact-card glass-card animate-on-scroll">
+              <div class="fact-icon-wrap">
+                <i data-lucide="clock" class="fact-icon"></i>
+              </div>
+              <div class="fact-content">
+                <span class="fact-label">Graduation Batch</span>
+                <span class="fact-value">2026 – 2030</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <div class="education-timeline-wrapper">
+          <div class="education-timeline-card glass-card animate-on-scroll">
+            <div class="edu-badge-row">
+              <span class="edu-time-badge">
+                <i data-lucide="calendar" class="badge-icon"></i> 2026 – 2030
+              </span>
+              <span class="edu-status-badge">
+                <span class="pulse-dot"></span> Currently Pursuing (1st Year)
+              </span>
+            </div>
+
+            <div class="edu-main-info">
+              <div class="edu-icon-box">
+                <i data-lucide="graduation-cap" class="edu-main-icon"></i>
+              </div>
+              <div>
+                <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+                <h4 class="edu-major">Artificial Intelligence and Data Science</h4>
+                <p class="edu-institution">
+                  <i data-lucide="building-2" class="inline-icon"></i> Viswajyothi College of Engineering
+                </p>
+                <p class="edu-location">
+                  <i data-lucide="map-pin" class="inline-icon"></i> Kerala, India
+                </p>
+              </div>
+            </div>
+
+            <div class="edu-divider"></div>
+
+            <div class="edu-highlights">
+              <h5 class="edu-focus-heading">Core Areas of Study & Development:</h5>
+              <div class="edu-focus-tags">
+                <span class="focus-tag"><i data-lucide="cpu" class="tag-icon"></i> AI & Data Science Fundamentals</span>
+                <span class="focus-tag"><i data-lucide="code" class="tag-icon"></i> Python Programming</span>
+                <span class="focus-tag"><i data-lucide="database" class="tag-icon"></i> Relational Database Management (MySQL)</span>
+                <span class="focus-tag"><i data-lucide="git-branch" class="tag-icon"></i> Algorithms & Logic Building</span>
+                <span class="focus-tag"><i data-lucide="users" class="tag-icon"></i> Technical Presentation & Communication</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">What I Bring to the Table</span>
+          <h2 class="section-title">Skills & Competencies</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Technical Skills Category -->
+          <div class="skill-category-card glass-card animate-on-scroll">
+            <div class="category-header">
+              <div class="category-icon-box">
+                <i data-lucide="terminal" class="category-icon"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Technical Skills</h3>
+                <p class="category-desc">Core programming languages & data tools</p>
+              </div>
+            </div>
+
+            <div class="skill-items-container">
+              
+              <!-- Python Skill Card -->
+              <div class="skill-item-card">
+                <div class="skill-item-top">
+                  <div class="skill-item-info">
+                    <div class="skill-icon-pill python-pill">
+                      <i data-lucide="code-2" class="skill-glyph"></i>
+                    </div>
+                    <div>
+                      <h4 class="skill-name">Python</h4>
+                      <span class="skill-type">Programming & Problem Solving</span>
+                    </div>
+                  </div>
+                  <span class="skill-level-badge">Core Language</span>
+                </div>
+                <p class="skill-detail-text">
+                  Writing clean, logical Python scripts, implementing algorithms, and exploring computational problem solving.
+                </p>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill fill-python" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <!-- MySQL Skill Card -->
+              <div class="skill-item-card">
+                <div class="skill-item-top">
+                  <div class="skill-item-info">
+                    <div class="skill-icon-pill mysql-pill">
+                      <i data-lucide="database" class="skill-glyph"></i>
+                    </div>
+                    <div>
+                      <h4 class="skill-name">MySQL</h4>
+                      <span class="skill-type">Relational Database Management</span>
+                    </div>
+                  </div>
+                  <span class="skill-level-badge">Database Tool</span>
+                </div>
+                <p class="skill-detail-text">
+                  Designing relational schemas, writing structured SQL queries, data manipulation, and table management.
+                </p>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill fill-mysql" style="width: 80%;"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Soft Skills Category -->
+          <div class="skill-category-card glass-card animate-on-scroll">
+            <div class="category-header">
+              <div class="category-icon-box soft-icon-box">
+                <i data-lucide="sparkles" class="category-icon"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Interpersonal & Soft Skills</h3>
+                <p class="category-desc">Communication, articulation & leadership</p>
+              </div>
+            </div>
+
+            <div class="skill-items-container">
+              
+              <!-- Public Speaking Skill Card -->
+              <div class="skill-item-card">
+                <div class="skill-item-top">
+                  <div class="skill-item-info">
+                    <div class="skill-icon-pill speech-pill">
+                      <i data-lucide="mic" class="skill-glyph"></i>
+                    </div>
+                    <div>
+                      <h4 class="skill-name">Public Speaking</h4>
+                      <span class="skill-type">Communication & Presentation</span>
+                    </div>
+                  </div>
+                  <span class="skill-level-badge">Core Strength</span>
+                </div>
+                <p class="skill-detail-text">
+                  Articulating ideas confidently, delivering engaging presentations, and effectively communicating technical concepts to diverse audiences.
+                </p>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill fill-speaking" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <!-- Continuous Learning Highlight Card -->
+              <div class="skill-item-card learning-card">
+                <div class="learning-card-content">
+                  <div class="learning-icon-box">
+                    <i data-lucide="lightbulb" class="learning-icon"></i>
+                  </div>
+                  <div>
+                    <h4 class="skill-name">Active Skill Expansion</h4>
+                    <p class="skill-detail-text">
+                      Currently deepening knowledge in AI mathematics, algorithmic design, and full-stack software development workflows.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- 
+      DEVELOPER NOTE FOR ANGEL:
+      When you build new projects, you can easily add them here!
+      Simply copy the template structure inside the comments below and paste it into the projects-grid container.
+    -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">Portfolio & Creations</span>
+          <h2 class="section-title">Projects</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <!-- Graceful Handling for First-Year Stage -->
+        <div class="projects-in-progress-wrapper animate-on-scroll">
+          <div class="in-progress-card glass-card">
+            
+            <div class="in-progress-icon-wrapper">
+              <div class="pulsing-orbit">
+                <i data-lucide="code-2" class="in-progress-center-icon"></i>
+              </div>
+            </div>
+
+            <div class="in-progress-text">
+              <div class="in-progress-badge">
+                <i data-lucide="hammer" class="badge-icon"></i>
+                <span>Currently In The Lab</span>
+              </div>
+              <h3 class="in-progress-heading">Projects in Development</h3>
+              <p class="in-progress-desc">
+                As a first-year student, I am currently focused on building strong programming foundations in <strong>Python</strong> and <strong>MySQL</strong>. Hands-on projects exploring data analysis, algorithms, and practical AI applications will be published here soon!
+              </p>
+              
+              <div class="in-progress-roadmap">
+                <h4 class="roadmap-title"><i data-lucide="compass" class="inline-icon"></i> Upcoming Focus Areas:</h4>
+                <div class="roadmap-grid">
+                  <div class="roadmap-item">
+                    <span class="roadmap-dot"></span>
+                    <div>
+                      <strong>Python Data Automation</strong>
+                      <p>Data processing scripts and algorithmic problem-solving tools.</p>
+                    </div>
+                  </div>
+                  <div class="roadmap-item">
+                    <span class="roadmap-dot"></span>
+                    <div>
+                      <strong>Database-Driven Applications</strong>
+                      <p>Full schema implementations and SQL-backed management systems.</p>
+                    </div>
+                  </div>
+                  <div class="roadmap-item">
+                    <span class="roadmap-dot"></span>
+                    <div>
+                      <strong>Machine Learning Explorations</strong>
+                      <p>Foundational AI models and data visualization pipelines.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="in-progress-cta">
+                <a href="https://github.com/am2423282-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i data-lucide="github" class="btn-icon"></i>
+                  <span>Follow my progress on GitHub</span>
+                  <i data-lucide="external-link" class="btn-external-icon"></i>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- 
+        ===================================================================
+        FUTURE PROJECTS TEMPLATE (UNCOMMENT AND ADD YOUR PROJECTS HERE):
+        ===================================================================
+        <div class="projects-grid">
+          <div class="project-card glass-card">
+            <div class="project-header">
+              <div class="project-folder-icon"><i data-lucide="folder"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/am2423282-cpu/project-name" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo"><i data-lucide="github"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Project Name</h3>
+            <p class="project-description">A concise description of the project, problem solved, and architecture used.</p>
+            <div class="project-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+        ===================================================================
+        -->
+
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <!-- 
+      DEVELOPER NOTE FOR ANGEL:
+      When you secure internships, research fellowships, or student leadership roles, 
+      you can add them to this timeline section.
+    -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">Career & Journey</span>
+          <h2 class="section-title">Experience</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <!-- Graceful Academic Journey Card -->
+        <div class="experience-showcase-wrapper animate-on-scroll">
+          <div class="experience-card glass-card">
+            
+            <div class="exp-header-row">
+              <div class="exp-role-info">
+                <div class="exp-icon-box">
+                  <i data-lucide="briefcase" class="exp-icon"></i>
+                </div>
+                <div>
+                  <h3 class="exp-title">Foundational Academic Journey</h3>
+                  <h4 class="exp-company">Viswajyothi College of Engineering • B.Tech AI & DS</h4>
+                </div>
+              </div>
+              <span class="exp-period-badge">2026 – Present</span>
+            </div>
+
+            <div class="exp-body">
+              <p class="exp-description">
+                Currently embarking on my first year of undergraduate engineering studies. Focusing on core academic rigor, computational thinking, and software craftsmanship to prepare for upcoming internships, research, and collaborative industry projects.
+              </p>
+
+              <div class="exp-highlights-list">
+                <div class="exp-point">
+                  <i data-lucide="check-circle-2" class="point-icon"></i>
+                  <span>Mastering object-oriented concepts and logic building in <strong>Python</strong>.</span>
+                </div>
+                <div class="exp-point">
+                  <i data-lucide="check-circle-2" class="point-icon"></i>
+                  <span>Working on relational data modeling, query optimization, and normalization in <strong>MySQL</strong>.</span>
+                </div>
+                <div class="exp-point">
+                  <i data-lucide="check-circle-2" class="point-icon"></i>
+                  <span>Honing interpersonal communication and technical presentation skills through <strong>Public Speaking</strong>.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-footer">
+              <div class="exp-badge-info">
+                <i data-lucide="info" class="info-icon"></i>
+                <span>Open to future internship opportunities, collaborative hackathons, and technical projects.</span>
+              </div>
+              <a href="#contact" class="btn btn-sm btn-outline">
+                <span>Connect with Me</span>
+                <i data-lucide="arrow-right" class="btn-icon"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        
+        <div class="section-header animate-on-scroll">
+          <span class="section-subtitle">Let's Connect</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="section-title-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Details Cards -->
+          <div class="contact-info-column">
+            
+            <div class="contact-intro-card glass-card animate-on-scroll">
+              <h3 class="contact-card-title">Get in Touch</h3>
+              <p class="contact-card-desc">
+                Whether you’d like to discuss technology, collaborate on an idea, explore potential opportunities, or simply say hi, my inbox is always open!
+              </p>
+            </div>
+
+            <!-- Email Card with Copy Feature -->
+            <div class="contact-method-card glass-card animate-on-scroll" id="card-email">
+              <div class="method-icon-box">
+                <i data-lucide="mail" class="method-icon"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Email Address</span>
+                <a href="mailto:am2423282@gmail.com" class="method-value link-highlight">am2423282@gmail.com</a>
+              </div>
+              <button class="method-action-btn" data-copy="am2423282@gmail.com" title="Copy Email to Clipboard" aria-label="Copy Email">
+                <i data-lucide="copy" class="action-icon"></i>
+                <span class="action-tooltip">Copy</span>
+              </button>
+            </div>
+
+            <!-- Phone Card with Copy Feature -->
+            <div class="contact-method-card glass-card animate-on-scroll" id="card-phone">
+              <div class="method-icon-box">
+                <i data-lucide="phone" class="method-icon"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Phone Number</span>
+                <a href="tel:8700154149" class="method-value link-highlight">+91 8700154149</a>
+              </div>
+              <button class="method-action-btn" data-copy="8700154149" title="Copy Phone Number to Clipboard" aria-label="Copy Phone Number">
+                <i data-lucide="copy" class="action-icon"></i>
+                <span class="action-tooltip">Copy</span>
+              </button>
+            </div>
+
+            <!-- Location Card -->
+            <div class="contact-method-card glass-card animate-on-scroll" id="card-location">
+              <div class="method-icon-box">
+                <i data-lucide="map-pin" class="method-icon"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Location</span>
+                <span class="method-value">Kerala, India</span>
+              </div>
+            </div>
+
+            <!-- Social Links Row -->
+            <div class="contact-socials-card glass-card animate-on-scroll">
+              <span class="socials-label">Connect on Social Profiles</span>
+              <div class="social-links-row">
+                <a href="https://github.com/am2423282-cpu" target="_blank" rel="noopener noreferrer" class="social-btn github-social" aria-label="GitHub Profile">
+                  <i data-lucide="github" class="social-icon"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/angel-maria-189b12431" target="_blank" rel="noopener noreferrer" class="social-btn linkedin-social" aria-label="LinkedIn Profile">
+                  <i data-lucide="linkedin" class="social-icon"></i>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Message Form -->
+          <div class="contact-form-column animate-on-scroll">
+            <div class="contact-form-card glass-card">
+              <div class="form-header">
+                <div class="form-icon-box">
+                  <i data-lucide="send" class="form-icon"></i>
+                </div>
+                <div>
+                  <h3 class="form-title">Send a Direct Message</h3>
+                  <p class="form-subtitle">Fill in the fields below to start a conversation.</p>
+                </div>
+              </div>
+
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="user-name" class="form-label">Your Name <span class="required-star">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="user-name" name="name" class="form-input" placeholder="e.g. Alex Smith" required>
+                  </div>
+                  <span class="error-message" id="name-error">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="user-email" class="form-label">Your Email <span class="required-star">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="user-email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+                  </div>
+                  <span class="error-message" id="email-error">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="user-subject" class="form-label">Subject <span class="required-star">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="file-text" class="input-icon"></i>
+                    <input type="text" id="user-subject" name="subject" class="form-input" placeholder="e.g. Collaboration / Inquiry" required>
+                  </div>
+                  <span class="error-message" id="subject-error">Please enter a subject.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="user-message" class="form-label">Message <span class="required-star">*</span></label>
+                  <div class="input-wrapper textarea-wrapper">
+                    <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                    <textarea id="user-message" name="message" class="form-input form-textarea" rows="4" placeholder="Write your message here..." required></textarea>
+                  </div>
+                  <span class="error-message" id="message-error">Please enter your message.</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                  <span class="btn-text">Send Message</span>
+                  <i data-lucide="send" class="btn-icon"></i>
+                </button>
+
+                <div id="form-feedback" class="form-feedback" role="alert" style="display: none;"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-name">Angel Maria</span>
+            <span class="logo-bracket">&gt;</span>
+          </a>
+          <p class="footer-tagline">
+            B.Tech AI & Data Science Student • Viswajyothi College of Engineering
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-social-links">
+            <li>
+              <a href="https://github.com/am2423282-cpu" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="github" class="inline-icon"></i> GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/angel-maria-189b12431" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="linkedin" class="inline-icon"></i> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="mailto:am2423282@gmail.com">
+                <i data-lucide="mail" class="inline-icon"></i> Email
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; <span id="current-year">2026</span> <strong>Angel Maria</strong>. All rights reserved.
+        </p>
+        <p class="credit-text">
+          Designed with clean HTML, Vanilla CSS & Modern JS.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <i data-lucide="check-circle" class="toast-icon"></i>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
